@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280">
+  <title>Perfil de cuenco</title>
+  <desc>Media silueta de un cuenco. El eje de revolución está en x = 128.</desc>
+  <line x1="128" y1="24" x2="128" y2="250" stroke="#c5c0b6" stroke-width="1" stroke-dasharray="4 4"/>
+  <path id="perfil" data-eje="128" fill="none" stroke="#2a7d78" stroke-width="3" stroke-linecap="round"
+        d="M42,70
+           C40,78 42,96 48,112
+           C58,150 82,186 118,206
+           C124,210 128,212 128,212"/>
+</svg>

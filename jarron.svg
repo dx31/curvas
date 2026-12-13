@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 360" width="220" height="360">
+  <title>Perfil de jarrón</title>
+  <desc>Curva de diseño usada como perfil de revolución. El eje está en x = 118.</desc>
+  <!-- Eje de revolución -->
+  <line x1="118" y1="18" x2="118" y2="342" stroke="#c5c0b6" stroke-width="1" stroke-dasharray="4 4"/>
+  <path id="perfil" data-eje="118" fill="none" stroke="#b5522a" stroke-width="3" stroke-linecap="round"
+        d="M78,36
+           C52,40 40,58 46,80
+           C52,104 86,112 92,142
+           C100,176 38,190 34,228
+           C30,268 58,292 80,312
+           C92,324 74,336 62,344
+           L104,344"/>
+</svg>

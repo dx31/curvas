@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 360" width="220" height="360">
+  <title>Perfil de copa</title>
+  <desc>Curva de diseño usada como perfil de revolución. El eje está en x = 124.</desc>
+  <line x1="124" y1="18" x2="124" y2="342" stroke="#c5c0b6" stroke-width="1" stroke-dasharray="4 4"/>
+  <path id="perfil" data-eje="124" fill="none" stroke="#c4922a" stroke-width="3" stroke-linecap="round"
+        d="M62,34
+           C40,42 34,78 42,112
+           C48,138 70,154 78,170
+           C84,182 70,190 72,206
+           L76,252
+           C76,268 58,274 50,288
+           C42,304 52,320 74,328
+           L112,330"/>
+</svg>
